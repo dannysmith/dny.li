@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/dannysmith/morning-briefing-generator/refs/heads/main/dailybriefs/latest.md",
+    "slug": "daily-brief",
+    "created": "2025-08-17T21:27:05.764Z",
+    "updated": "2025-08-17T21:27:05.764Z",
+    "metadata": {}
+  },
+  {
     "url": "https://simonwillison.net/2025/Jul/13/django-birthday/",
     "slug": "django20",
     "created": "2025-07-14T13:04:00.001Z",
